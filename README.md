@@ -260,7 +260,7 @@ http://127.0.0.1:5500
 - `POST /api/cart/remove/`
 - `POST /api/orders/checkout/`
 - `POST /api/orders/verify-payment/`
-- `GET /api/orders/`
+- `GET /api/orders/`           
 
 ---
 
