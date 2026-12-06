@@ -291,10 +291,6 @@ http://127.0.0.1:5500
 
 Built by Sonia
 
-- GitHub: https://github.com/soniasonu
-- LinkedIn: https://linkedin.com/in/soniajayesh
-
----
                 
 ## License
 
