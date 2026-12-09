@@ -31,7 +31,7 @@ Backend API: https://velora-fragrances-ecommerce-2.onrender.com/api/perfumes/
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/6fdf4185-12f7-4d49-93b8-4c197075daf3" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/cc0b8f09-648d-4d2e-b81a-fb781498097f" />
 
-              
+---              
 ## Features
 
 ### Storefront
@@ -67,7 +67,6 @@ Backend API: https://velora-fragrances-ecommerce-2.onrender.com/api/perfumes/
 - Average rating is computed live and displayed across the site
 
 ---
-
 ## Tech Stack
 
 | Layer | Technology |
@@ -80,7 +79,6 @@ Backend API: https://velora-fragrances-ecommerce-2.onrender.com/api/perfumes/
 | Frontend | HTML, CSS, JavaScript |
 
 ---
-
 ## Project Structure
 
 ```text
@@ -108,7 +106,6 @@ velora-fragrances/
 ```
 
 ---  
-
 ## Architecture
 
 ### High-level flow
@@ -134,7 +131,6 @@ MySQL Database
 - AI search is grounded in the real product catalog before generating a response
 
 ---
-
 ## Setup
 
 ### Prerequisites
@@ -144,7 +140,6 @@ MySQL Database
 - Optional: Razorpay test-mode key for card/UPI payments
 
 ---
-
 ### 1. Clone the project
 ```bash
 git clone https://github.com/soniasonu/velora-fragrances-ecommerce.git
@@ -234,7 +229,6 @@ http://127.0.0.1:5500
 ```
 
 ---
-
 ## API Overview
 
 ### Authentication
@@ -263,7 +257,6 @@ http://127.0.0.1:5500
 - `GET /api/orders/`           
 
 ---
-
 ## Known Limitations
 
 - No automated test suite yet
@@ -274,7 +267,6 @@ http://127.0.0.1:5500
 - Backend is hosted on a free tier and may have cold starts
 
 ---
-
 ## Future Improvements
 
 - Add automated tests
@@ -286,12 +278,11 @@ http://127.0.0.1:5500
 - Improve deployment and autoscaling
 
 ---
-
 ## Author
 
 Built by Sonia
 
-                
+---                
 ## License
 
 This project is for educational and portfolio use.
