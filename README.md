@@ -14,7 +14,7 @@ This project was built to showcase end-to-end full-stack development in a realis
 - order tracking and customer-facing commerce workflows
 
 This project reflects my ability to move from product idea to working application, API design, and deployment-ready implementation.             
-
+           
 Live Demo: https://velora-fragrances.netlify.app
 
 Backend API: https://velora-fragrances-ecommerce-2.onrender.com/api/perfumes/
